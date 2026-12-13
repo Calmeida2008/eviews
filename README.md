@@ -123,3 +123,4 @@ Right-click the equation in the workfile and choose Name, then give it a name. I
 EViews is a product of IHS Global Inc. Windows, Excel, Stata, and SAS are trademarks of their respective owners. Feature names and menu paths follow the current EViews release and may differ in older versions.
 
 <!-- m:b657b51e22 -->
+
